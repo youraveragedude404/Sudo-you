@@ -13,7 +13,7 @@ Se creó a partir de una entrevista de 7 preguntas sobre tu vida.
 3. Listo. No necesitas instalar nada, ni internet, ni un servidor.
 
 Todo el juego (imágenes, música y código) está dentro de ese único archivo.
-link del juego sudo-you.netlify.app
+el link del juego es la versión 2 el archivo HTML es la versión 1
 ---
 
 ## Cuenta y progreso

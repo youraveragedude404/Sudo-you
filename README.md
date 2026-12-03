@@ -2,7 +2,7 @@
 
 Un videojuego de plataformas y acción que corre en el navegador. **Tú eres el protagonista**: tus metas son los niveles, tus malos hábitos son los enemigos y tus fortalezas son tus superpoderes.
 
-Se creó a partir de una entrevista de 7 preguntas sobre tu vida.
+## Se creó a partir de una entrevista de 7 preguntas sobre tu vida.
 
 ---
 
